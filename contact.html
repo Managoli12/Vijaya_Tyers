@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body {
+  background: #f6f6f6;
+}
+
+/* Top banner with background image */
+.top-banner {
+  background: url('back.jpg') no-repeat center center / cover;
+  padding: 60px 20px 150px;
+  text-align: center;
+  color: #fff;
+}
+
+.top-banner h1 {
+  font-size: 1.8rem;
+}
+
+.top-banner span {
+  color: #ff6b00;
+}
+
+.top-banner p {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+/* Contact section with form and info */
+.contact-section {
+  max-width: 1000px;
+  margin: -30px auto 40px;
+  background: #fff;
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.contact-form, .contact-info {
+  flex: 1;
+  padding: 30px;
+}
+
+.contact-info {
+  background: linear-gradient(45deg, #fc954b, #e5a03e);
+  color: #fff;
+}
+
+.contact-info h3 {
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.info-block {
+  margin-bottom: 15px;
+}
+
+.info-block p, .info-block a {
+  font-size: 0.95rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Small Google Map inside contact info */
+.map-container {
+  margin-top: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 250px;
+  border: none;
+}
+
+/* Contact form styles */
+.contact-form h2 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.contact-form label {
+  font-size: 0.9rem;
+  margin-top: 12px;
+  display: block;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 8px 12px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.contact-form .phone-field {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.contact-form select {
+  min-width: 80px;
+  padding: 8px 6px;
+  font-size: 0.9rem;
+}
+
+.contact-form button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #ff6b00;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background: #e55b00;
+}
+.footer {
+  background-color: #002147; /* Dark blue */
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.footer .social {
+  margin-bottom: 8px;
+}
+
+.footer .social a {
+  color: #fff;
+  font-size: 20px;
+  margin: 0 8px;
+  display: inline-block;
+  transition: color 0.3s;
+}
+
+.footer .social a:hover {
+  color: #ff6b00; /* Accent on hover */
+}
+
+.footer p {
+  color: #fff;
+  font-size: 0.9rem;
+  margin: 5px 0 0;
+}
+
+
+@media (max-width: 800px) {
+  .contact-section {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="top-banner">
+  <h1>We are eager to <span>hear from you!</span></h1>
+  <p>Feel free to get in touch with the team if you have any questions</p>
+</div>
+
+<div class="contact-section">
+  <div class="contact-form">
+    <h2>Fill out the form to hear from our Team!</h2>
+    <form>
+      <label>Name</label>
+      <input type="text" placeholder="Enter your name" required>
+
+      <label>Phone</label>
+      <div class="phone-field">
+        <select required>
+          <option value="+91">+91</option>
+          <option value="+1">+1</option>
+          <option value="+44">+44</option>
+          <option value="+61">+61</option>
+        </select>
+        <input type="text" placeholder="Enter mobile number" required pattern="[0-9]{6,15}">
+      </div>
+
+      <label>E-mail</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Your Messages</label>
+      <textarea placeholder="Type here..." required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+  <div class="contact-info">
+    <h3>Contact Info</h3>
+    <div class="info-block">
+      <strong>India</strong>
+      <p>9880111111, 9886700500</p>
+      <a href="Vijyatyers@gmail.com">enquiry@example.com</a>
+      <p>Ganpati circle, beside Hero showroom, Gacchinakatti Colony, Vijayapura, Karnataka 586101.</p>
+    </div>
+
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15275.491453808132!2d75.6978291871582!3d16.832662100000025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc6557f7f8b70b3%3A0xa5d6b08f2b0c4a4f!2sVijay%20Tyres!5e0!3m2!1sen!2sin!4v1751263701166!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</div>
+<section class="footer">
+        <section class="footer">
+  <div class="social">
+    <a href="#"><i class='bx bxl-youtube'></i></a>
+    <a href="#"><i class='bx bxl-facebook'></i></a>
+    <a href="#"><i class='bx bxl-twitter'></i></a>
+    <a href="#"><i class='bx bxl-instagram'></i></a>
+    <a href="#"><i class='bx bxl-whatsapp'></i></a>
+  </div>
+  <p>&#169; 2025 TiersPoint All Rights Reserved</p>
+</section>
+</section>
+
+</body>
+</html>

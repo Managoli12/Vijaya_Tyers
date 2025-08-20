@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Car Tyres</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f3f4f6;
+      padding: 20px;
+    }
+
+    .heading {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .heading span {
+      color: #fd052f;
+      font-size: 1rem;
+    }
+
+    .heading h2 {
+      font-size: 2rem;
+      margin: 0.5rem 0;
+    }
+
+    .heading p {
+      color: #666;
+    }
+
+    .cars-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .box {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      width: 280px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    .box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .box img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      transition: transform 0.5s ease;
+    }
+
+    .box:hover img {
+      transform: scale(1.05);
+    }
+
+    .box h2 {
+      padding: 1rem;
+      font-size: 1.2rem;
+      background-color: #e6f0ff;
+      color: #333;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .box:hover h2 {
+      background-color: #fd052f;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Car Section -->
+  <section class="cars" id="cars">
+    <div class="heading">
+      <span>All Car Tyres</span>
+      <h2>We have all types of car tyres</h2>
+      <p>Lorem ipsum dolor sit amet consectetur<br>adipisicing elit. Nulls, corporis.</p>
+    </div>
+        <div class="cars-container">
+  <!-- Box 1 -->
+  <a href="bridgestone.html" class="box" style="text-decoration: none;">
+    <img src="cars tyers/tyers3.jpg" alt="Bridgestone" />
+    <h2>Bridgestone</h2>
+  </a>
+
+  <!-- Box 2 -->
+  <a href="michelin.html" class="box" style="text-decoration: none;">
+    <img src="cars tyers/tyers4.jpg" alt="Michelin" />
+    <h2>Michelin</h2>
+  </a>
+
+  <!-- Box 3 -->
+  <a href="Apollo Tyers.html" class="box" style="text-decoration: none;">
+    <img src="cars tyers/tyers5.jpg" alt="Apollo" />
+    <h2>Apollo Tyres</h2>
+  </a>
+
+  <!-- Box 4 -->
+  <a href="CEAT.html" class="box" style="text-decoration: none;">
+    <img src="cars tyers/tyers6.jpg" alt="CEAT" />
+    <h2>CEAT</h2>
+  </a>
+
+  <!-- Box 5 -->
+  <a href="JK Tyers.html" class="box" style="text-decoration: none;">
+    <img src="cars tyers/tyers7.jpg" alt="JK Tyres" />
+    <h2>JK Tyres</h2>
+  </a>
+
+  <!-- Box 6 -->
+  <a href="Yokohama.html" class="box" style="text-decoration: none;">
+    <img src="cars tyers/tyers8.jpg" alt="Yokohama" />
+    <h2>Yokohama</h2>
+  </a>
+
+  <!-- Box 7 -->
+  <a href="Sports.html" class="box" style="text-decoration: none;">
+    <img src="cars tyers/tyers9.jpg" alt="Sports" />
+    <h2>Sports</h2>
+  </a>
+
+  <!-- Box 8 -->
+  <a href="EnergyXL40.html" class="box" style="text-decoration: none;">
+    <img src="cars tyers/tyers10.jpg" alt="EnergyXL40" />
+    <h2>EnergyXL40</h2>
+  </a>
+</div>
+
+  </section>
+
+</body>
+<script>
+  function openModal(title, desc, imgSrc) {
+    document.getElementById('modalTitle').innerText = title;
+    document.getElementById('modalDesc').innerText = desc;
+    document.getElementById('modalImg').src = imgSrc;
+    document.getElementById('tyreModal').style.display = 'flex';
+  }
+
+  function closeModal() {
+    document.getElementById('tyreModal').style.display = 'none';
+  }
+</script>
+
+</html>
